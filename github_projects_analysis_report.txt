@@ -1,0 +1,294 @@
+GITHUB PROJECTS SQL ANALYSIS REPORT
+==================================================
+
+SUMMARY
+ total_repositories  average_stars
+                100       20804.65
+
+REPOSITORIES > 10,000 STARS
+                                                                        name                      owner  stars         language
+                                                                  tensorflow                 tensorflow 197044              C++
+                                                                transformers                huggingface 164225           Python
+                                                            ML-For-Beginners                  microsoft  89489 Jupyter Notebook
+                                                                      funNLP             fighting41love  82526           Python
+                                                    awesome-machine-learning               josephmisiti  74061           Python
+                                                                scikit-learn               scikit-learn  66968           Python
+                                                                      gradio                 gradio-app  43377           Python
+500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code              ashishpatel26  36368          Unknown
+                                                                 C-Plus-Plus              TheAlgorithms  34585              C++
+                                                                      netron                 lutzroeder  33362       JavaScript
+                                                             ML-From-Scratch            eriklindernoren  32491           Python
+                                                                  applied-ml                  eugeneyan  30068          Unknown
+                                     machine-learning-for-software-engineers                    ZuzooVn  28863          Unknown
+                                          linkedin-skill-assessments-quizzes                  Ebazhanov  28812           Python
+                                                                 cs249r_book               harvard-edge  27953           Python
+                                                                        shap                       shap  25693 Jupyter Notebook
+                                                   homemade-machine-learning                   trekhleb  24765 Jupyter Notebook
+                                                                      Paddle               PaddlePaddle  24057              C++
+                                                           best-of-ml-python                lukasmasuch  23717          Unknown
+                                                                           C              TheAlgorithms  22329                C
+                                                                        onnx                       onnx  21326           Python
+                                                                        rasa                     RasaHQ  21295           Python
+                                                                     video2x                     k4yt3x  20964              C++
+                                         awesome-production-machine-learning                  EthicalML  20851          Unknown
+                                                machine-learning-for-trading              stefan-jansen  20504 Jupyter Notebook
+                                            stanford-cs-229-machine-learning                   afshinea  20126          Unknown
+                                                                   ml-agents         Unity-Technologies  19632               C#
+                                                                    LightGBM               lightgbm-org  18696              C++
+                                                              ml-engineering                     stas00  18653           Python
+                                                  Machine-Learning-Tutorials                 ujjwalkarn  18108          Unknown
+                                                                      ML-NLP                   NLP-LOVE  17794 Jupyter Notebook
+                                                                        brpc                     apache  17585              C++
+                                                          ML-YouTube-Courses                    dair-ai  17361          Unknown
+                                                                    numpy-ml                  ddbourgin  16334           Python
+                                                             transformers.js                huggingface  16261       JavaScript
+                                                          mml-book.github.io                   mml-book  15884 Jupyter Notebook
+                                                                    kubeflow                   kubeflow  15821          Unknown
+                                                              cheatsheets-ai             kailashahirwar  15428          Unknown
+                                                                        ggml                   ggml-org  15193              C++
+                                                                         Qix                   ty4z2008  15185          Unknown
+                                                                      imgaug                      aleju  14739           Python
+                                                                     bullet3              bulletphysics  14680              C++
+                                                                  ChatterBot                 gunthercox  14510           Python
+                                                                        dlib                  davisking  14432              C++
+                                                                         nni                  microsoft  14363           Python
+                                                  mit-deep-learning-book-pdf                   janishar  14197             Java
+                                                                         ivy                    unifyai  14170           Python
+                                                                 handson-ml3                     ageron  13950 Jupyter Notebook
+                                                   machine-learning-zoomcamp              DataTalksClub  13939 Jupyter Notebook
+                                                                         tvm                     apache  13669           Python
+                                                                    Ai-Learn                   tangyudi  13266          Unknown
+                                                       deep-learning-drizzle                   kmario23  12932             HTML
+                                                  machine-learning-interview                   khangich  12783          Unknown
+                                                python-machine-learning-book                      rasbt  12641 Jupyter Notebook
+                                                                predictionio                     apache  12518            Scala
+                                                                        lime                   marcotcr  12165       JavaScript
+                                                                    cleanlab                   cleanlab  11628           Python
+                                                  dive-into-machine-learning dive-into-machine-learning  11392          Unknown
+                                                                MLAlgorithms                    rushter  11166           Python
+                                                                  turicreate                      apple  11160              C++
+                                                   amazon-sagemaker-examples                        aws  10977 Jupyter Notebook
+                             A-Curated-List-of-ML-System-Design-Case-Studies               Engineer1999  10943          Unknown
+                                                                       dolly             databrickslabs  10805           Python
+                                                                     doccano                    doccano  10744           Python
+                                                                 mlcourse.ai                      Yorko  10687           Python
+                                             machine-learning-systems-design                  chiphuyen  10529             HTML
+                                                            Machine-Learning               Jack-Cherish  10370           Python
+                                                      machine-learning-notes                 roboticcam  10331 Jupyter Notebook
+                                                         3D-Machine-Learning                timzhang642  10193          Unknown
+                                                                        tpot               EpistasisLab  10051 Jupyter Notebook
+
+REPOSITORIES CONTAINING 'Machine'
+                                                                        name                      owner  stars         language
+                                                    awesome-machine-learning               josephmisiti  74061           Python
+500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code              ashishpatel26  36368          Unknown
+                                     machine-learning-for-software-engineers                    ZuzooVn  28863          Unknown
+                                                   homemade-machine-learning                   trekhleb  24765 Jupyter Notebook
+                                         awesome-production-machine-learning                  EthicalML  20851          Unknown
+                                                machine-learning-for-trading              stefan-jansen  20504 Jupyter Notebook
+                                            stanford-cs-229-machine-learning                   afshinea  20126          Unknown
+                                                  Machine-Learning-Tutorials                 ujjwalkarn  18108          Unknown
+                                                   machine-learning-zoomcamp              DataTalksClub  13939 Jupyter Notebook
+                                                  machine-learning-interview                   khangich  12783          Unknown
+                                                python-machine-learning-book                      rasbt  12641 Jupyter Notebook
+                                                  dive-into-machine-learning dive-into-machine-learning  11392          Unknown
+                                             machine-learning-systems-design                  chiphuyen  10529             HTML
+                                                            Machine-Learning               Jack-Cherish  10370           Python
+                                                      machine-learning-notes                 roboticcam  10331 Jupyter Notebook
+                                                         3D-Machine-Learning                timzhang642  10193          Unknown
+                                                             machinelearning                     dotnet   9347               C#
+                                                   machine_learning_examples             lazyprogrammer   8911           Python
+                       state-of-the-art-result-for-machine-learning-problems                 RedditSota   8895          Unknown
+                                                  financial-machine-learning                     firmai   8749           Python
+                                                             machinelearning                     ljpzzz   8706 Jupyter Notebook
+                                                      MachineLearning_Python                  lawlite19   8580           Python
+                                                 Machine-Learning-Collection             aladdinpersson   8485           Python
+                                                machine-learning-cheat-sheet                soulmachine   8043              TeX
+                                                    machine-learning-roadmap                  mrdbourke   7893          Unknown
+                                                machine-learning-yearning-cn            deeplearning-ai   7844              CSS
+                                    Machine-Learning-Specialization-Coursera              greyhatguy007   7782 Jupyter Notebook
+                                             Machine-learning-learning-notes                   Vay-keen   7762          Unknown
+                                          Learn_Machine_Learning_in_3_Months                 llSourcell   7606          Unknown
+                                                   industry-machine-learning                     firmai   7485 Jupyter Notebook
+
+AND QUERY
+                              name language  stars
+                      transformers   Python 164225
+                            funNLP   Python  82526
+          awesome-machine-learning   Python  74061
+                      scikit-learn   Python  66968
+                            gradio   Python  43377
+                   ML-From-Scratch   Python  32491
+linkedin-skill-assessments-quizzes   Python  28812
+                       cs249r_book   Python  27953
+                              onnx   Python  21326
+                              rasa   Python  21295
+                    ml-engineering   Python  18653
+                          numpy-ml   Python  16334
+                            imgaug   Python  14739
+                        ChatterBot   Python  14510
+                               nni   Python  14363
+                               ivy   Python  14170
+                               tvm   Python  13669
+                          cleanlab   Python  11628
+                      MLAlgorithms   Python  11166
+                             dolly   Python  10805
+                           doccano   Python  10744
+                       mlcourse.ai   Python  10687
+                  Machine-Learning   Python  10370
+
+OR QUERY
+                              name language  stars
+                        tensorflow      C++ 197044
+                      transformers   Python 164225
+                            funNLP   Python  82526
+          awesome-machine-learning   Python  74061
+                      scikit-learn   Python  66968
+                            gradio   Python  43377
+                       C-Plus-Plus      C++  34585
+                   ML-From-Scratch   Python  32491
+linkedin-skill-assessments-quizzes   Python  28812
+                       cs249r_book   Python  27953
+                            Paddle      C++  24057
+                              onnx   Python  21326
+                              rasa   Python  21295
+                           video2x      C++  20964
+                          LightGBM      C++  18696
+                    ml-engineering   Python  18653
+                              brpc      C++  17585
+                          numpy-ml   Python  16334
+                              ggml      C++  15193
+                            imgaug   Python  14739
+                           bullet3      C++  14680
+                        ChatterBot   Python  14510
+                              dlib      C++  14432
+                               nni   Python  14363
+                               ivy   Python  14170
+                               tvm   Python  13669
+                          cleanlab   Python  11628
+                      MLAlgorithms   Python  11166
+                        turicreate      C++  11160
+                             dolly   Python  10805
+                           doccano   Python  10744
+                       mlcourse.ai   Python  10687
+                  Machine-Learning   Python  10370
+                            sktime   Python   9943
+                          catboost      C++   9069
+         machine_learning_examples   Python   8911
+                           pattern   Python   8860
+        financial-machine-learning   Python   8749
+                     vowpal_wabbit      C++   8705
+            MachineLearning_Python   Python   8580
+       Machine-Learning-Collection   Python   8485
+                      auto-sklearn   Python   8126
+
+NOT QUERY
+                                                                        name         language  stars
+                                                                  tensorflow              C++ 197044
+                                                            ML-For-Beginners Jupyter Notebook  89489
+500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code          Unknown  36368
+                                                                 C-Plus-Plus              C++  34585
+                                                                      netron       JavaScript  33362
+                                                                  applied-ml          Unknown  30068
+                                     machine-learning-for-software-engineers          Unknown  28863
+                                                                        shap Jupyter Notebook  25693
+                                                   homemade-machine-learning Jupyter Notebook  24765
+                                                                      Paddle              C++  24057
+                                                           best-of-ml-python          Unknown  23717
+                                                                           C                C  22329
+                                                                     video2x              C++  20964
+                                         awesome-production-machine-learning          Unknown  20851
+                                                machine-learning-for-trading Jupyter Notebook  20504
+                                            stanford-cs-229-machine-learning          Unknown  20126
+                                                                   ml-agents               C#  19632
+                                                                    LightGBM              C++  18696
+                                                  Machine-Learning-Tutorials          Unknown  18108
+                                                                      ML-NLP Jupyter Notebook  17794
+                                                                        brpc              C++  17585
+                                                          ML-YouTube-Courses          Unknown  17361
+                                                             transformers.js       JavaScript  16261
+                                                          mml-book.github.io Jupyter Notebook  15884
+                                                                    kubeflow          Unknown  15821
+                                                              cheatsheets-ai          Unknown  15428
+                                                                        ggml              C++  15193
+                                                                         Qix          Unknown  15185
+                                                                     bullet3              C++  14680
+                                                                        dlib              C++  14432
+                                                  mit-deep-learning-book-pdf             Java  14197
+                                                                 handson-ml3 Jupyter Notebook  13950
+                                                   machine-learning-zoomcamp Jupyter Notebook  13939
+                                                                    Ai-Learn          Unknown  13266
+                                                       deep-learning-drizzle             HTML  12932
+                                                  machine-learning-interview          Unknown  12783
+                                                python-machine-learning-book Jupyter Notebook  12641
+                                                                predictionio            Scala  12518
+                                                                        lime       JavaScript  12165
+                                                  dive-into-machine-learning          Unknown  11392
+                                                                  turicreate              C++  11160
+                                                   amazon-sagemaker-examples Jupyter Notebook  10977
+                             A-Curated-List-of-ML-System-Design-Case-Studies          Unknown  10943
+                                             machine-learning-systems-design             HTML  10529
+                                                      machine-learning-notes Jupyter Notebook  10331
+                                                         3D-Machine-Learning          Unknown  10193
+                                                                        tpot Jupyter Notebook  10051
+                                                     Stock-Prediction-Models Jupyter Notebook   9484
+                                                                         cog               Go   9459
+                                                                     golearn               Go   9438
+                                                             machinelearning               C#   9347
+                                                              AIMLInterviews Jupyter Notebook   9333
+                                                awesome-ml-for-cybersecurity          Unknown   9293
+                                                       awesome-project-ideas          Unknown   9267
+                                                                    catboost              C++   9069
+                       state-of-the-art-result-for-machine-learning-problems          Unknown   8895
+                                                             machinelearning Jupyter Notebook   8706
+                                                               vowpal_wabbit              C++   8705
+                                                           approachingalmost          Unknown   8372
+                                              introduction_to_ml_with_python Jupyter Notebook   8147
+                                                machine-learning-cheat-sheet              TeX   8043
+                                                                      cortex               Go   8010
+                                                    machine-learning-roadmap          Unknown   7893
+                                                machine-learning-yearning-cn              CSS   7844
+                                    Machine-Learning-Specialization-Coursera Jupyter Notebook   7782
+                                             Machine-learning-learning-notes          Unknown   7762
+                                                           awesome-youtubers         Markdown   7694
+                                          Learn_Machine_Learning_in_3_Months          Unknown   7606
+                                                                       h2o-3 Jupyter Notebook   7493
+                                                   industry-machine-learning Jupyter Notebook   7485
+
+TOP 10
+                                                                        name          owner  stars         language
+                                                                  tensorflow     tensorflow 197044              C++
+                                                                transformers    huggingface 164225           Python
+                                                            ML-For-Beginners      microsoft  89489 Jupyter Notebook
+                                                                      funNLP fighting41love  82526           Python
+                                                    awesome-machine-learning   josephmisiti  74061           Python
+                                                                scikit-learn   scikit-learn  66968           Python
+                                                                      gradio     gradio-app  43377           Python
+500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code  ashishpatel26  36368          Unknown
+                                                                 C-Plus-Plus  TheAlgorithms  34585              C++
+                                                                      netron     lutzroeder  33362       JavaScript
+
+LANGUAGES WITH MORE THAN 5 REPOSITORIES
+        language  repository_count
+          Python                30
+         Unknown                23
+Jupyter Notebook                19
+             C++                12
+
+CREATION TRENDS
+creation_year  repository_count
+         2009                 1
+         2010                 2
+         2011                 2
+         2013                 3
+         2014                 6
+         2015                 7
+         2016                14
+         2017                17
+         2018                18
+         2019                 7
+         2020                10
+         2021                 6
+         2022                 3
+         2023                 3
+         2024                 1
